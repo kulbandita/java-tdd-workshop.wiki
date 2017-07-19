@@ -15,11 +15,20 @@ set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_131
 set PATH=.;%JAVA_HOME%\bin;%PATH%
 ```
 
+**Hello.java** แบบไม่มี package
+````
+     public static void main(String ... args){
+          System.out.println("Hello World");
+     }
+}
+````
 คำสั่งสำหรับรันโปรแกรมคือ
+```
 java Hello.java
 javac Hello
+```
 
-
+**Hello.java** แบบมี package
 ````
 package demo;
 
@@ -30,12 +39,15 @@ public class Hello {
 }
 ````
 
-แต่ถ้าหากมี package จะต้องตั้ง classpath
+เมื่อมี package จะต้องตั้ง classpath
 
 ````
 javac -d classes Hello.java
 mkdir classes
 set CLASSPATH=.;D:\classes;%CLASSPATH%
+````
+แล้วจึงใช้คำสั่งนี้รันโปรแกรม
+````
 java Hello.java
 javac demo.Hello
 ````
