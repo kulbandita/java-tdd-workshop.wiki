@@ -12,6 +12,8 @@ git clone https://github.com/kulbandita/java-tdd-workshop.git
 เปิดโปรแกรม IntelliJ
 File > Open เพื่อเปิดโฟลเดอร์ที่ clone มา
 
+***
+
 # Commit & Push Project
 
 ````
